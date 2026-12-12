@@ -1,6 +1,6 @@
 # Dairy Supply Chain Management in India: From Village Milk Collection to Packaged Dairy Products
 
-India's dairy industry depends on an extensive network that connects milk producers, collection centres, processing facilities, distributors and consumers. Maintaining milk quality throughout this journey requires efficient procurement, temperature management, hygienic processing and reliable distribution. As the packaged dairy market develops, companies operating across these stages are becoming increasingly important. The business model of Govindah Nutrition Limited provides a relevant context for understanding how organised milk procurement and processing contribute to the dairy value chain.
+India's dairy industry depends on an extensive network that connects milk producers, collection centres, processing facilities, distributors and consumers. Maintaining milk quality throughout this journey requires efficient procurement, temperature management, hygienic processing and reliable distribution. As the packaged dairy market develops, companies operating across these stages are becoming increasingly important. Understanding [dairy supply chain management](https://www.finowings.com/IPO/govindah-nutrition-ipo) provides a useful perspective on how organised milk procurement and processing contribute to India's dairy value chain.
 
 ## Understanding the Structure of India's Dairy Supply Chain
 
